@@ -7,9 +7,17 @@
   "date": "2026-11-04",
   "value": 40.95
  },
+ "BANCOINDIA": {
+  "date": "2026-11-30",
+  "value": 67.88
+ },
  "COFORGE": {
   "date": "2026-11-01",
   "value": 0.0
+ },
+ "CUPID": {
+  "date": "2026-11-30",
+  "value": 47.69
  },
  "ENGINERSIN": {
   "date": "2026-11-04",
@@ -47,6 +55,10 @@
   "date": "2026-11-07",
   "value": 66.66
  },
+ "NEULANDLAB": {
+  "date": "2026-11-30",
+  "value": 32.26
+ },
  "PERSISTENT": {
   "date": "2026-11-01",
   "value": 28.82
@@ -54,6 +66,10 @@
  "PRICOLLTD": {
   "date": "2026-11-15",
   "value": 38.51
+ },
+ "SHAILY": {
+  "date": "2026-11-30",
+  "value": 41.09
  },
  "TIPSMUSIC": {
   "date": "2026-11-01",
