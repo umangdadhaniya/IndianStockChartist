@@ -3,6 +3,10 @@
   "date": "2026-12-03",
   "value": 32.66
  },
+ "AEROENTER": {
+  "date": "2026-12-04",
+  "value": 52.45
+ },
  "ANANDRATHI": {
   "date": "2026-11-04",
   "value": 40.95
@@ -43,6 +47,10 @@
   "date": "2026-11-07",
   "value": 44.81
  },
+ "KOVAI": {
+  "date": "2026-12-04",
+  "value": 56.53
+ },
  "KRISHNADEF": {
   "date": "2026-11-09",
   "value": 55.22
@@ -67,8 +75,12 @@
   "date": "2026-11-30",
   "value": 32.26
  },
+ "NINSYS": {
+  "date": "2026-12-04",
+  "value": 47.4
+ },
  "PERSISTENT": {
-  "date": "2026-11-01",
+  "date": "2026-12-04",
   "value": 28.82
  },
  "PRICOLLTD": {
