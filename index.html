@@ -16,6 +16,7 @@
   --paper: #f3f5f2; --grid: #e3e8e2; --card: #ffffff; --ink: #14222b; --muted: #5b6b72;
   --line: #d5ddd8; --accent: #1d5a7e; --up: #17834a; --up-soft: #dcf1e3; --down: #c2352b;
   --down-soft: #fbe2df; --flat: #9a6b10; --flat-soft: #f6ebcf;
+  --bk-basket: #2066a0; --bk-nifty: #8a979d;
   --display: "Archivo", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
   --body: "IBM Plex Sans", "Segoe UI", Roboto, Arial, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
@@ -26,12 +27,14 @@
     --paper: #0f161b; --grid: #17222a; --card: #151f26; --ink: #e5ecee; --muted: #93a4ab;
     --line: #26343d; --accent: #6cb4de; --up: #4cc985; --up-soft: #133325; --down: #f07a6f;
     --down-soft: #3a1b18; --flat: #e2b552; --flat-soft: #352a12; color-scheme: dark;
+    --bk-basket: #52a3e0; --bk-nifty: #66747c;
   }
 }
 :root[data-theme="dark"] {
   --paper: #0f161b; --grid: #17222a; --card: #151f26; --ink: #e5ecee; --muted: #93a4ab;
   --line: #26343d; --accent: #6cb4de; --up: #4cc985; --up-soft: #133325; --down: #f07a6f;
   --down-soft: #3a1b18; --flat: #e2b552; --flat-soft: #352a12; color-scheme: dark;
+  --bk-basket: #52a3e0; --bk-nifty: #66747c;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; }
@@ -258,6 +261,117 @@ footer p { max-width: 80ch; margin: 0 0 8px; }
 .mtf-break { width: 100%; min-width: 0; border-collapse: collapse; margin-top: 14px; font-size: 14px; }
 .mtf-break td { text-align: left; white-space: normal; padding: 7px 4px; border-bottom: 1px solid var(--line); }
 .mtf-break td:last-child { white-space: nowrap; text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; }
+
+/* Basket: builder on the left, Nifty comparison on the right */
+.bk { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 14px; align-items: start; }
+@media (max-width: 880px) { .bk { grid-template-columns: minmax(0, 1fr); } }
+.bk-f { display: grid; gap: 14px; }
+.bk-f label { display: grid; gap: 6px; font: 600 14px/1.3 var(--body); }
+.bk-f input { width: 100%; min-width: 0; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); color: var(--ink); font: 500 16px/1.2 var(--mono); }
+.bk-f input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.bk-f input::placeholder { color: var(--muted); opacity: .75; }
+.bk-f #bkName, .bk-f #bkFind { font-family: var(--body); }
+.bk-f input[type="date"] { min-height: 42px; }
+.bk-when { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: end; }
+@media (max-width: 520px) { .bk-when { grid-template-columns: minmax(0, 1fr); } }
+.bk-pre { display: flex; gap: 4px; flex-wrap: wrap; }
+.bk-pre button { border: 1px solid var(--line); background: var(--card); color: var(--muted); border-radius: 999px; padding: 8px 10px; font: 600 13px/1 var(--mono); cursor: pointer; }
+.bk-pre button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.bk-pre button:focus-visible, .bk-x:focus-visible, .bk-mine button:focus-visible, .bk-chart:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.bk-note { margin: -6px 0 0; font-size: 13px; color: var(--muted); }
+.bk-note:empty { display: none; }
+.bk-rows { display: grid; gap: 8px; }
+.bk-rows:empty { display: none; }
+.bk-head, .bk-row { display: grid; grid-template-columns: minmax(0, 1fr) 84px 118px 36px; gap: 8px; align-items: center; }
+.bk-head { padding: 0 8px 0 12px; font: 500 11px/1.2 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.bk-row { border: 1px solid var(--line); border-radius: 8px; padding: 8px 8px 8px 12px; background: var(--card); }
+.bk-row.bad { border-color: var(--down); }
+.bk-nm { min-width: 0; }
+.bk-nm .s { font: 800 17px/1.1 var(--display); font-stretch: 88%; overflow-wrap: anywhere; }
+.bk-nm .nm { color: var(--muted); font-size: 12.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bk-f .bk-in { display: block; }
+.bk-in span { display: none; }
+.bk-f .bk-row input { padding: 8px 9px; font-size: 15px; }
+.bk-x { width: 36px; height: 36px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--muted); font: 500 18px/1 var(--body); cursor: pointer; display: grid; place-items: center; padding: 0; }
+.bk-x:hover { border-color: var(--down); color: var(--down); }
+@media (max-width: 520px) {
+  .bk-head { display: none; }
+  .bk-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 36px; grid-template-areas: "nm nm x" "q p p"; row-gap: 8px; }
+  .bk-row .bk-nm { grid-area: nm; } .bk-row .bk-x { grid-area: x; }
+  .bk-row .bk-in:nth-of-type(1) { grid-area: q; } .bk-row .bk-in:nth-of-type(2) { grid-area: p; }
+  .bk-in span { display: block; font: 500 11px/1.2 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+}
+.bk-search { position: relative; }
+.bk-list { position: absolute; z-index: 6; left: 0; right: 0; top: calc(100% + 4px); margin: 0; padding: 4px; list-style: none; background: var(--card); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 10px 28px rgba(20, 34, 43, .16); max-height: 330px; overflow-y: auto; }
+.bk-list li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px; align-items: baseline; padding: 9px 10px; border-radius: 6px; cursor: pointer; }
+.bk-list li b { font: 700 15px/1.2 var(--display); font-stretch: 90%; }
+.bk-list li .nm { color: var(--muted); font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bk-list li .num { font-size: 13px; color: var(--muted); }
+.bk-list li[aria-selected="true"], .bk-list li:hover { background: var(--paper); }
+.bk-list li.none { display: block; color: var(--muted); cursor: default; }
+.bk-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.bk-actions .btn { cursor: pointer; }
+.bk-actions .ok { font: 500 12px/1 var(--mono); color: var(--up); }
+.bk-out { display: grid; gap: 12px; min-width: 0; }
+.bk-hero { display: grid; gap: 10px; }
+.bk-vs { display: flex; gap: 10px 32px; flex-wrap: wrap; align-items: end; }
+.bk-vs .v { font: 800 clamp(36px, 6.5vw, 54px)/1 var(--display); font-stretch: 78%; margin-top: 4px; }
+.bk-vs .k { display: flex; align-items: center; gap: 7px; }
+.bk-verdict { margin: 0; max-width: 62ch; }
+.bk-cagr { margin: 0; font-size: 14px; color: var(--muted); }
+.bk-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.bk-tiles .card { padding: 12px 14px; }
+.bk-tiles .val { font: 600 19px/1.2 var(--mono); margin-top: 6px; overflow-wrap: anywhere; }
+.bk-tiles .sub { font-size: 12.5px; margin-top: 4px; }
+.lk { display: inline-block; width: 16px; height: 0; border-top: 2px solid; border-radius: 2px; vertical-align: middle; }
+.lk.b { border-color: var(--bk-basket); } .lk.n { border-color: var(--bk-nifty); }
+.bk-ch-head { display: flex; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; align-items: baseline; margin-bottom: 8px; }
+.bk-legend { display: flex; gap: 14px; font-size: 13px; color: var(--muted); }
+.bk-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.bk-chart { position: relative; touch-action: pan-y; border-radius: 6px; }
+.bk-chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.bk-chart .grid-l { stroke: var(--grid); stroke-width: 1; }
+.bk-chart .zero-l { stroke: var(--line); stroke-width: 1; }
+.bk-chart .ax { fill: var(--muted); font: 500 11px/1 var(--mono); }
+.bk-chart .end { fill: var(--ink); font: 600 12px/1 var(--mono); }
+.bk-chart .lead { stroke: var(--line); stroke-width: 1; }
+.bk-chart .ln { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.bk-chart .ln.b { stroke: var(--bk-basket); } .bk-chart .ln.n { stroke: var(--bk-nifty); }
+.bk-chart .dot { stroke: var(--card); stroke-width: 2; }
+.bk-chart .dot.b { fill: var(--bk-basket); } .bk-chart .dot.n { fill: var(--bk-nifty); }
+.bk-chart .xh { stroke: var(--muted); stroke-width: 1; }
+.bk-tip { position: absolute; top: 0; z-index: 3; pointer-events: none; min-width: 170px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; box-shadow: 0 6px 18px rgba(20, 34, 43, .14); font-size: 13px; }
+.bk-tip .d { font: 500 11px/1.3 var(--mono); color: var(--muted); letter-spacing: .04em; text-transform: uppercase; margin-bottom: 4px; }
+.bk-tip .r { display: grid; grid-template-columns: 16px auto minmax(0, 1fr); gap: 8px; align-items: center; white-space: nowrap; }
+.bk-tip .r strong { font: 600 14px/1.5 var(--mono); }
+.bk-tip .r em { font-style: normal; color: var(--muted); overflow: hidden; text-overflow: ellipsis; }
+.bk-nochart { padding: 24px 6px; color: var(--muted); }
+.bk-data { margin-top: 10px; }
+.bk-data summary { cursor: pointer; color: var(--muted); font: 500 13px/1.3 var(--mono); }
+.bk-data .table-wrap { margin-top: 10px; max-height: 320px; overflow-y: auto; }
+.bk-data table { min-width: 460px; font-size: 14px; }
+.bk-data th { position: sticky; top: 0; background: var(--card); }
+.bk-hold { margin-top: 14px; }
+.bk-hold table { min-width: 860px; font-size: 14px; }
+.bk-hold td .nm { display: block; color: var(--muted); font-size: 12px; max-width: 220px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bk-hold td b { font: 700 15px/1.2 var(--display); font-stretch: 90%; }
+.bk-hold tfoot td { font-weight: 600; border-top: 1px solid var(--line); border-bottom: 0; }
+.bk-tag { display: inline-block; margin-left: 6px; font: 500 10px/1 var(--mono); letter-spacing: .04em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 3px 6px; vertical-align: middle; }
+.bk-mine { margin-top: 22px; }
+.bk-mine-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 10px; margin-top: 10px; }
+.bk-mine .item { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: center; padding: 10px 10px 10px 14px; }
+.bk-mine .item.on { border-color: var(--accent); }
+.bk-mine .open { text-align: left; background: none; border: 0; padding: 0; color: inherit; font: inherit; cursor: pointer; min-width: 0; }
+.bk-mine .open b { display: block; font: 700 17px/1.2 var(--display); font-stretch: 88%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bk-mine .open span { display: block; color: var(--muted); font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bk-mine .del { width: auto; min-width: 36px; padding: 0 10px; font-size: 13px; }
+.bk-mine .del.sure { border-color: var(--down); color: var(--down); }
+.bk-empty { display: grid; gap: 12px; justify-items: start; }
+.bk-empty p { margin: 0; }
+.bk-empty .btn { cursor: pointer; }
+.bk-shared { display: flex; gap: 8px 12px; flex-wrap: wrap; align-items: center; border: 1px dashed var(--accent); background: var(--card); border-radius: 10px; padding: 10px 14px; font-size: 14px; }
+.bk-shared[hidden] { display: none; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 </style>
 </head>
 <body>
@@ -286,6 +400,7 @@ footer p { max-width: 80ch; margin: 0 0 8px; }
     <button class="tab" role="tab" id="tab-studies" data-tab="studies">My studies</button>
     <button class="tab" role="tab" id="tab-flows" data-tab="flows">FII / DII</button>
     <button class="tab" role="tab" id="tab-blog" data-tab="blog">Trading blog</button>
+    <button class="tab" role="tab" id="tab-basket" data-tab="basket">Basket</button>
     <button class="tab" role="tab" id="tab-mtf" data-tab="mtf">MTF calculator</button>
     <button class="tab" role="tab" id="tab-contact" data-tab="contact">Contact</button>
   </div>
@@ -404,6 +519,52 @@ footer p { max-width: 80ch; margin: 0 0 8px; }
     </article>
   </section>
 
+  <section class="wrap panel" id="p-basket" role="tabpanel" aria-labelledby="tab-basket" hidden>
+    <div class="panel-head">
+      <div><div class="label">Build · compare · share</div><h2>Basket</h2>
+        <p>Put stocks in a basket with quantity and buy price, then see how the basket did against Nifty 50 since the day you bought. Save it, or share it with one link.</p></div>
+      <div class="label" id="bkAsOf"></div>
+    </div>
+    <div class="bk-shared" id="bkShared" hidden>
+      <span>Someone shared this basket with you. Change anything you like; it is yours to save.</span>
+      <button type="button" class="btn" id="bkSaveCopy" style="cursor:pointer">Save a copy</button>
+    </div>
+    <div class="bk" style="margin-top:14px">
+      <form class="card bk-f" id="bkForm" autocomplete="off" onsubmit="return false">
+        <label>Basket name<input id="bkName" maxlength="60" placeholder="My basket"></label>
+        <div class="bk-when">
+          <label>Bought on<input id="bkDate" type="date"></label>
+          <div class="bk-pre" id="bkPre" role="group" aria-label="Bought this long ago">
+            <button type="button" data-m="1" aria-pressed="false">1M</button>
+            <button type="button" data-m="3" aria-pressed="false">3M</button>
+            <button type="button" data-m="6" aria-pressed="false">6M</button>
+            <button type="button" data-m="12" aria-pressed="false">1Y</button>
+            <button type="button" data-m="24" aria-pressed="false">2Y</button>
+            <button type="button" data-m="36" aria-pressed="false">3Y</button>
+          </div>
+        </div>
+        <p class="bk-note" id="bkDateNote"></p>
+        <div class="bk-rows" id="bkRows"></div>
+        <div class="bk-search">
+          <label for="bkFind" class="sr-only">Add a stock</label>
+          <input id="bkFind" type="search" enterkeyhint="done" placeholder="+ Add a stock: name or symbol" role="combobox" aria-expanded="false" aria-controls="bkList" aria-autocomplete="list" autocomplete="off" spellcheck="false">
+          <ul class="bk-list" id="bkList" role="listbox" aria-label="Matching stocks" hidden></ul>
+        </div>
+        <p class="bk-note" id="bkFormNote" style="margin:0">Leave buy price empty to use that stock's closing price on the buy date.</p>
+        <div class="bk-actions">
+          <button type="button" class="btn solid" id="bkSave">Save basket</button>
+          <button type="button" class="btn" id="bkNew">New basket</button>
+          <span class="ok" id="bkSaved" role="status" hidden>Saved</span>
+        </div>
+      </form>
+      <div class="bk-out" id="bkOut"><div class="card empty">Loading prices…</div></div>
+    </div>
+    <div class="bk-hold" id="bkHold"></div>
+    <div class="bk-mine" id="bkMine"></div>
+    <p class="src" id="bkSrc"></p>
+    <div class="sr-only" id="bkLive" aria-live="polite"></div>
+  </section>
+
   <section class="wrap panel" id="p-mtf" role="tabpanel" aria-labelledby="tab-mtf" hidden>
     <div class="panel-head">
       <div><div class="label">Margin Trading Facility</div><h2>MTF calculator</h2>
@@ -471,6 +632,7 @@ footer p { max-width: 80ch; margin: 0 0 8px; }
     li: '<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4v-11Z"/></svg>'
   };
   I.wa = '<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>';
+  window.ISC_ICONS = I; /* shared with basket.js */
   function shareRow(id, t) {
     var u = studyUrl(id), tt = encodeURIComponent(t);
     return '<div class="share-row"><button type="button" class="btn" data-share="' + id + '" data-title="' + esc(t) + '">' + I.share + 'Share</button>' +
@@ -704,6 +866,7 @@ footer p { max-width: 80ch; margin: 0 0 8px; }
     '<button class="card" data-go="focus"><div class="label">Stocks in focus</div><div class="big">' + S.stocks.length + " stock" + (S.stocks.length === 1 ? "" : "s") + '</div><div class="sub">' + esc(S.stocks.map(function (s) { return s.symbol; }).join(", ") || "None today") + "</div></button>" +
     (lastFlow ? '<button class="card" data-go="flows"><div class="label">FII / DII · ' + esc(dstr(lastFlow.date, { day: "numeric", month: "short" })) + '</div><div class="big"><span class="' + cls(lastFlow.fii) + '">' + signed(lastFlow.fii, 0) + '</span> / <span class="' + cls(lastFlow.dii) + '">' + signed(lastFlow.dii, 0) + '</span></div><div class="sub">₹ crore, FII / DII net</div></button>' : "") +
     '<button class="card" data-go="strong"><div class="label">Strong stocks</div><div class="big">' + S.strong.length + " stock" + (S.strong.length === 1 ? "" : "s") + '</div><div class="sub">' + esc(S.strong.map(function (s) { return s.symbol; }).join(", ") || "None today") + "</div></button>" +
+    '<button class="card" data-go="basket"><div class="label">New · Basket</div><div class="big">Basket vs Nifty</div><div class="sub">Add stocks with quantity and buy price, compare with Nifty 50, share the link.</div></button>' +
     '<button class="card" data-go="contact"><div class="label">Daily updates</div><div class="big">Telegram</div><div class="sub">@IndianStockChartist</div></button>';
 
   /* contact */
@@ -733,6 +896,7 @@ footer p { max-width: 80ch; margin: 0 0 8px; }
     items.push("Stocks in focus: " + S.stocks.length);
     items.push("Strong stocks: " + (S.strong.length ? esc(S.strong.map(function (s) { return s.symbol; }).join(", ")) : "none today"));
     items.push("No update on weekends and NSE holidays");
+    items.push('<span class="hi">New: Basket tab</span> build your own basket and compare it with Nifty 50');
     items.push('Bitcoin update: back at the 59,000 to 63,000 support zone (Trading blog)');
     items.push('New on the Trading blog: when to trade Bitcoin, 10 years of 4H and 2H data');
     SP.forEach(function (p) { items.push('<span class="hi">' + esc(p.tag) + ": " + esc(p.symbol) + "</span> " + esc(p.title.toLowerCase()) + (", " + esc(p.watch.label.toLowerCase()) + " " + esc(p.watch.value))); });
@@ -742,8 +906,24 @@ footer p { max-width: 80ch; margin: 0 0 8px; }
   })();
 
   /* tabs with #hash */
-  var tabs = ["market", "focus", "strong", "studies", "flows", "blog", "mtf", "contact"];
+  var tabs = ["market", "focus", "strong", "studies", "flows", "blog", "basket", "mtf", "contact"];
+  function revealTab() {
+    var t = document.querySelector('.tab[aria-selected="true"]'), bar = t && t.parentNode;
+    if (!bar || bar.scrollWidth <= bar.clientWidth) return;
+    var r = t.getBoundingClientRect(), b = bar.getBoundingClientRect();
+    bar.scrollLeft += (r.left + r.width / 2) - (b.left + b.width / 2);
+  }
   function show(name, push) {
+    showTab(name, push);
+    revealTab();
+  }
+  function showTab(name, push) {
+    if (name.indexOf("bk=") === 0) { /* shared basket link: #bk=... (basket.js reads it) */
+      tabs.forEach(function (t) { $("p-" + t).hidden = t !== "basket"; $("tab-" + t).setAttribute("aria-selected", String(t === "basket")); });
+      if (window.ISC_BASKET) window.ISC_BASKET.open(name);
+      window.scrollTo(0, 0);
+      return;
+    }
     if (name.indexOf("st-") === 0) {
       tabs.forEach(function (t) { $("p-" + t).hidden = t !== "strong"; $("tab-" + t).setAttribute("aria-selected", String(t === "strong")); });
       var el = document.getElementById(name);
@@ -756,6 +936,7 @@ footer p { max-width: 80ch; margin: 0 0 8px; }
     tabs.forEach(function (t) { $("p-" + t).hidden = t !== name; $("tab-" + t).setAttribute("aria-selected", String(t === name)); });
     if (push && location.hash !== "#" + name) history.replaceState(null, "", "#" + name);
     window.scrollTo(0, 0);
+    if (name === "basket" && window.ISC_BASKET) window.ISC_BASKET.show();
   }
   Array.prototype.forEach.call(document.querySelectorAll("[data-tab],[data-go]"), function (el) {
     el.addEventListener("click", function () { show(el.dataset.tab || el.dataset.go, true); });
@@ -764,6 +945,7 @@ footer p { max-width: 80ch; margin: 0 0 8px; }
   show(location.hash.slice(1));
 })();
 </script>
+<script src="basket.js"></script>
 <script>
 /* MTF calculator */
 (function () {
