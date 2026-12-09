@@ -1,8 +1,13 @@
 {
   "unit": "₹ crore, cash market, net",
   "source": "NSE provisional data via upstox.com, 5paisa.com and niftytrader.in",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-07",
   "daily": [
+    {
+      "date": "2026-12-07",
+      "fii": 683.64,
+      "dii": 3344.6
+    },
     {
       "date": "2026-12-04",
       "fii": -456.31,
@@ -147,11 +152,6 @@
       "date": "2026-10-26",
       "fii": -1462.49,
       "dii": 2609.57
-    },
-    {
-      "date": "2026-10-23",
-      "fii": 887.65,
-      "dii": 3235.36
     }
   ],
   "monthly": [
@@ -212,8 +212,8 @@
     },
     {
       "month": "2026-12",
-      "fii": 340,
-      "dii": 2910,
+      "fii": 1024,
+      "dii": 6255,
       "partial": true
     }
   ]
