@@ -436,7 +436,7 @@ footer p { max-width: 80ch; margin: 0 0 8px; }
   <section class="wrap panel" id="p-strong" role="tabpanel" aria-labelledby="tab-strong" hidden>
     <div class="panel-head">
       <div><div class="label">Updated on market days</div><h2>Strong stocks</h2>
-        <p>Stocks where both the business and the chart look strong today: steady returns on capital, growing sales and profit, low debt and high promoter holding, plus an uptrend on the bigger charts.</p></div>
+        <p>Stocks where both the business and the chart look strong today: steady returns on capital, growing sales and profit, low debt and high promoter holding, plus an uptrend on the bigger charts. Only stocks that joined this list this week or last week are shown.</p></div>
       <div class="legend" aria-label="Legend"><span class="chip Strong">Strong</span><span class="chip Bull">Bull</span><span class="chip Weak">Weak</span><span class="chip Bear">Bear</span></div>
     </div>
     <div id="specialList"></div>
@@ -691,7 +691,7 @@ footer p { max-width: 80ch; margin: 0 0 8px; }
   };
   var FW = S.focusWindow, wk = FW && FW.thisWeek;
   if (!S.stocks.length) {
-    $("stocks").innerHTML = '<div class="empty">No stock looks strong enough today. In a falling market, waiting is also a decision.</div>';
+    $("stocks").innerHTML = '<div class="empty">' + (FW && FW.hidden ? "No new stock came into focus this week or last week." : "No stock looks strong enough today. In a falling market, waiting is also a decision.") + "</div>";
   } else if (wk && S.stocks.every(function (s) { return s.since; })) {
     var lastEnd = new Date(wk + "T00:00:00"); lastEnd.setDate(lastEnd.getDate() - 1);
     var lastEndIso = lastEnd.getFullYear() + "-" + ("0" + (lastEnd.getMonth() + 1)).slice(-2) + "-" + ("0" + lastEnd.getDate()).slice(-2);
@@ -710,7 +710,7 @@ footer p { max-width: 80ch; margin: 0 0 8px; }
   /* strong stocks: business and chart both strong */
   var pct = function (v) { return v == null ? "n/a" : fmt(v, 1) + "%"; };
   var crore = function (v) { return v == null ? "" : "₹" + fmt(v, 0) + " Cr"; };
-  $("strongList").innerHTML = S.strong.length ? S.strong.map(function (s) {
+  var strongCard = function (s) {
     var f = s.fund || {};
     var cells = [["ROE 3Y", pct(f.roe3)], ["ROCE 3Y", pct(f.roce3)], ["Debt / Equity", f.de == null ? "n/a" : fmt(f.de, 2)],
       ["Sales growth", pct(f.salesG)], ["Profit growth", pct(f.profitG)], ["Promoter", pct(f.promoter)]];
@@ -719,11 +719,23 @@ footer p { max-width: 80ch; margin: 0 0 8px; }
     return '<article class="card stock" id="' + sid + '"><div class="stock-head"><div><div class="sym">' + esc(s.symbol) + '</div><div class="sub">' + esc(s.name) + "</div></div>" +
       '<div class="px"><div class="label">Close</div><div class="num">₹' + fmt(s.close) + "</div></div></div>" +
       '<div class="tags"><span class="badge">Business + chart strong</span><span class="tag">' + esc(s.horizon) + "</span>" +
-      (s.size ? '<span class="tag cap" title="' + esc(crore(s.mcapCr)) + '">' + esc(s.size) + "</span>" : "") + "</div>" +
+      (s.size ? '<span class="tag cap" title="' + esc(crore(s.mcapCr)) + '">' + esc(s.size) + "</span>" : "") +
+      (s.since ? '<span class="tag since">Strong since ' + dm(s.since) + "</span>" : "") + "</div>" +
       '<div class="fund">' + cells.map(function (c) { return '<div><div class="label">' + c[0] + '</div><div class="num">' + esc(c[1]) + "</div></div>"; }).join("") + "</div>" +
       '<div class="chips">' + chip("M", s.monthly) + chip("W", s.weekly) + chip("D", s.daily) + chip("4H", s.h4) + chip("1H", s.h1) + "</div>" +
       '<p class="note">' + esc(s.note) + "</p>" + shareRow(sid, st) + "</article>";
-  }).join("") : '<div class="empty">No stock passes both the business and the chart checks today. Strong businesses usually show up here once the market trend turns up.</div>';
+  };
+  if (!S.strong.length) {
+    $("strongList").innerHTML = '<div class="empty">' + (FW && FW.strongHidden ? "No stock joined this list this week or last week." :
+      "No stock passes both the business and the chart checks today. Strong businesses usually show up here once the market trend turns up.") + "</div>";
+  } else if (wk && S.strong.every(function (s) { return s.since; })) {
+    var sThis = S.strong.filter(function (s) { return s.since >= wk; }), sLast = S.strong.filter(function (s) { return s.since < wk; });
+    $("strongList").innerHTML = [["This week", sThis], ["Last week", sLast]].map(function (g) {
+      return g[1].length ? '<h3 class="wk-h">' + g[0] + "<span>" + g[1].length + (g[1].length === 1 ? " stock" : " stocks") + "</span></h3>" + g[1].map(strongCard).join("") : "";
+    }).join("");
+  } else {
+    $("strongList").innerHTML = S.strong.map(strongCard).join("");
+  }
 
   /* specials: hand-picked cards from special.js, shown above the strong list */
   var SP = window.SPECIAL || [];

@@ -1912,7 +1912,8 @@ window.SITE = {
         "profitG": 33.1,
         "de": 0.0,
         "promoter": 73.22
-      }
+      },
+      "since": "2026-12-02"
     },
     {
       "name": "Solar Industries India Ltd.",
@@ -1934,7 +1935,8 @@ window.SITE = {
         "profitG": 38.7,
         "de": 0.29,
         "promoter": 73.15
-      }
+      },
+      "since": "2026-12-03"
     },
     {
       "name": "UNO Minda Ltd.",
@@ -1956,7 +1958,8 @@ window.SITE = {
         "profitG": 27.0,
         "de": 0.4,
         "promoter": 68.36
-      }
+      },
+      "since": "2026-12-03"
     },
     {
       "name": "Banco Products (I) Limited",
@@ -1978,7 +1981,8 @@ window.SITE = {
         "profitG": 22.9,
         "de": 0.36,
         "promoter": 67.88
-      }
+      },
+      "since": "2026-11-30"
     }
   ],
   "fiiDii": {
@@ -2205,6 +2209,7 @@ window.SITE = {
   "focusWindow": {
     "from": "2026-11-30",
     "thisWeek": "2026-12-07",
-    "hidden": 36
+    "hidden": 36,
+    "strongHidden": 0
   }
 };
