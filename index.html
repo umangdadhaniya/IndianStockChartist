@@ -145,6 +145,10 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .fund .num { font-size: 15px; font-weight: 500; }
 .tags { display: flex; gap: 6px; flex-wrap: wrap; }
 .tag.cap { border-style: solid; border-color: var(--line); color: var(--muted); }
+.tag.since { border-style: solid; border-color: var(--line); color: var(--muted); }
+.wk-h { grid-column: 1 / -1; display: flex; gap: 6px 14px; flex-wrap: wrap; align-items: baseline; margin: 10px 0 -2px; font: 800 22px/1.1 var(--display); font-stretch: 88%; }
+.wk-h:first-child { margin-top: 0; }
+.wk-h span { font: 500 12px/1.3 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .badge { justify-self: start; font: 600 12px/1 var(--body); padding: 6px 10px; border-radius: 999px; background: var(--up); color: var(--card); }
 
 /* specials (hand-picked, e.g. Diwali special) */
@@ -423,7 +427,7 @@ footer p { max-width: 80ch; margin: 0 0 8px; }
   <section class="wrap panel" id="p-focus" role="tabpanel" aria-labelledby="tab-focus" hidden>
     <div class="panel-head">
       <div><div class="label">Updated on market days</div><h2>Stocks in focus</h2>
-        <p>Stocks whose charts look strongest right now, with trend strength on each timeframe.</p></div>
+        <p>Stocks whose charts look strongest right now, with trend strength on each timeframe. Only stocks that came into focus this week or last week are shown.</p></div>
       <div class="legend" aria-label="Legend"><span class="chip Strong">Strong</span><span class="chip Bull">Bull</span><span class="chip Weak">Weak</span><span class="chip Bear">Bear</span></div>
     </div>
     <div class="grid" id="stocks"></div>
@@ -676,14 +680,32 @@ footer p { max-width: 80ch; margin: 0 0 8px; }
       '</div><p class="nlevels-note">' + esc(NL.note) + ' Chart study only, not a buy or sell call.</p>';
   }
 
-  /* stocks */
-  $("stocks").innerHTML = S.stocks.length ? S.stocks.map(function (s) {
+  /* stocks in focus: grouped by the week each came into focus (this week, last week); older ones are left out upstream */
+  var dm = function (iso, y) { return new Date(iso + "T00:00:00").toLocaleDateString("en-IN", y ? { day: "numeric", month: "short", year: "numeric" } : { day: "numeric", month: "short" }); };
+  var focusCard = function (s) {
     return '<article class="card stock"><div class="stock-head"><div><div class="sym">' + esc(s.symbol) + '</div><div class="sub">' + esc(s.name) + "</div></div>" +
       '<div class="px"><div class="label">Close</div><div class="num">₹' + fmt(s.close) + "</div></div></div>" +
-      '<span class="tag">' + esc(s.horizon) + "</span>" +
+      '<div class="tags"><span class="tag">' + esc(s.horizon) + "</span>" + (s.since ? '<span class="tag since">In focus since ' + dm(s.since) + "</span>" : "") + "</div>" +
       '<div class="chips">' + chip("M", s.monthly) + chip("W", s.weekly) + chip("D", s.daily) + chip("4H", s.h4) + chip("1H", s.h1) + "</div>" +
       '<p class="note">' + esc(s.note) + "</p></article>";
-  }).join("") : '<div class="empty">No stock looks strong enough today. In a falling market, waiting is also a decision.</div>';
+  };
+  var FW = S.focusWindow, wk = FW && FW.thisWeek;
+  if (!S.stocks.length) {
+    $("stocks").innerHTML = '<div class="empty">No stock looks strong enough today. In a falling market, waiting is also a decision.</div>';
+  } else if (wk && S.stocks.every(function (s) { return s.since; })) {
+    var lastEnd = new Date(wk + "T00:00:00"); lastEnd.setDate(lastEnd.getDate() - 1);
+    var lastEndIso = lastEnd.getFullYear() + "-" + ("0" + (lastEnd.getMonth() + 1)).slice(-2) + "-" + ("0" + lastEnd.getDate()).slice(-2);
+    var groups = [
+      ["This week", "from " + dm(wk), S.stocks.filter(function (s) { return s.since >= wk; })],
+      ["Last week", dm(FW.from) + " – " + dm(lastEndIso), S.stocks.filter(function (s) { return s.since < wk; })]
+    ];
+    $("stocks").innerHTML = groups.map(function (g) {
+      return '<h3 class="wk-h">' + g[0] + "<span>" + g[1] + " · " + g[2].length + (g[2].length === 1 ? " stock" : " stocks") + "</span></h3>" +
+        (g[2].length ? g[2].map(focusCard).join("") : '<div class="empty" style="grid-column:1/-1">No new stock came into focus ' + (g[0] === "This week" ? "this week yet." : "last week.") + "</div>");
+    }).join("");
+  } else {
+    $("stocks").innerHTML = S.stocks.map(focusCard).join("");
+  }
 
   /* strong stocks: business and chart both strong */
   var pct = function (v) { return v == null ? "n/a" : fmt(v, 1) + "%"; };

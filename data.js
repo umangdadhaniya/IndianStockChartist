@@ -41,7 +41,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Bull",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
+      "note": "Strong on both monthly and weekly charts; short-term charts agree.",
+      "since": "2026-12-04"
     },
     {
       "name": "BEML Ltd.",
@@ -53,7 +54,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "Orchid Pharma Limited",
@@ -65,7 +67,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bear",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts cooling off."
+      "note": "Strong on both monthly and weekly charts; short-term charts cooling off.",
+      "since": "2026-12-08"
     },
     {
       "name": "Indegene Limited",
@@ -77,7 +80,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Strong",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-03"
     },
     {
       "name": "Dr. Reddy's Laboratories Ltd.",
@@ -89,7 +93,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "Sheetal Cool Products Limited",
@@ -101,7 +106,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Bull",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts agree."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts agree.",
+      "since": "2026-12-04"
     },
     {
       "name": "Aarti Drugs Limited",
@@ -113,7 +119,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-01"
     },
     {
       "name": "Macpower CNC Machines Limited",
@@ -125,7 +132,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-02"
     },
     {
       "name": "Aether Industries Ltd.",
@@ -137,7 +145,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Bull",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
+      "note": "Strong on both monthly and weekly charts; short-term charts agree.",
+      "since": "2026-12-02"
     },
     {
       "name": "Zim Laboratories Limited",
@@ -149,7 +158,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "Mangalam Global Enterprise Limited",
@@ -161,7 +171,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "Dalmia Bharat Sugar and Industries Limited",
@@ -173,7 +184,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "One Point One Solutions Limited",
@@ -185,7 +197,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-01"
     },
     {
       "name": "Ramkrishna Forgings Ltd.",
@@ -197,7 +210,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bear",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts cooling off."
+      "note": "Strong on both monthly and weekly charts; short-term charts cooling off.",
+      "since": "2026-12-04"
     },
     {
       "name": "Marine Electricals (India) Limited",
@@ -209,19 +223,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Bull",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
-    },
-    {
-      "name": "Greaves Cotton Limited",
-      "symbol": "GREAVESCOT",
-      "close": 353.75,
-      "monthly": "Strong",
-      "weekly": "Bull",
-      "daily": "Weak",
-      "h4": "Weak",
-      "h1": "Bull",
-      "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts agree.",
+      "since": "2026-12-08"
     },
     {
       "name": "Tech Mahindra Ltd.",
@@ -233,43 +236,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
-    },
-    {
-      "name": "Fine Organic Industries Limited",
-      "symbol": "FINEORG",
-      "close": 6526.5,
-      "monthly": "Strong",
-      "weekly": "Strong",
-      "daily": "Bull",
-      "h4": "Bull",
-      "h1": "Weak",
-      "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
-    },
-    {
-      "name": "Dhanlaxmi Bank Limited",
-      "symbol": "DHANBANK",
-      "close": 43.13,
-      "monthly": "Strong",
-      "weekly": "Bull",
-      "daily": "Strong",
-      "h4": "Strong",
-      "h1": "Weak",
-      "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
-    },
-    {
-      "name": "Asahi India Glass Ltd.",
-      "symbol": "ASAHIINDIA",
-      "close": 1236.1,
-      "monthly": "Strong",
-      "weekly": "Strong",
-      "daily": "Bull",
-      "h4": "Bull",
-      "h1": "Bull",
-      "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "Piramal Pharma Ltd.",
@@ -281,7 +249,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bear",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts cooling off."
+      "note": "Strong on both monthly and weekly charts; short-term charts cooling off.",
+      "since": "2026-12-03"
     },
     {
       "name": "Diamond Power Infrastructure Limited",
@@ -293,7 +262,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Strong",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
+      "note": "Strong on both monthly and weekly charts; short-term charts agree.",
+      "since": "2026-12-09"
     },
     {
       "name": "Shyam Metalics and Energy Ltd.",
@@ -305,7 +275,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "RSWM Limited",
@@ -317,7 +288,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Strong",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
+      "note": "Strong on both monthly and weekly charts; short-term charts agree.",
+      "since": "2026-12-04"
     },
     {
       "name": "Oriental Hotels Limited",
@@ -329,7 +301,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Bull",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts agree."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts agree.",
+      "since": "2026-12-04"
     },
     {
       "name": "Eternal Ltd.",
@@ -341,7 +314,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Bull",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
+      "note": "Strong on both monthly and weekly charts; short-term charts agree.",
+      "since": "2026-12-04"
     },
     {
       "name": "MM Forgings Limited",
@@ -353,19 +327,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Strong",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
-    },
-    {
-      "name": "Welspun Living Ltd.",
-      "symbol": "WELSPUNLIV",
-      "close": 288.45,
-      "monthly": "Bull",
-      "weekly": "Strong",
-      "daily": "Weak",
-      "h4": "Weak",
-      "h1": "Weak",
-      "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts agree.",
+      "since": "2026-12-01"
     },
     {
       "name": "Zen Technologies Ltd.",
@@ -377,19 +340,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
-    },
-    {
-      "name": "Kalyan Jewellers India Ltd.",
-      "symbol": "KALYANKJIL",
-      "close": 707.45,
-      "monthly": "Strong",
-      "weekly": "Strong",
-      "daily": "Strong",
-      "h4": "Strong",
-      "h1": "Bull",
-      "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-02"
     },
     {
       "name": "Gujarat Fluorochemicals Ltd.",
@@ -401,19 +353,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
-    },
-    {
-      "name": "Punjab National Bank",
-      "symbol": "PNB",
-      "close": 153.27,
-      "monthly": "Bull",
-      "weekly": "Strong",
-      "daily": "Weak",
-      "h4": "Strong",
-      "h1": "Bull",
-      "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "Jyoti CNC Automation Ltd.",
@@ -425,7 +366,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-02"
     },
     {
       "name": "Shivalik Bimetal Controls Limited",
@@ -437,7 +379,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bear",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts cooling off."
+      "note": "Strong on both monthly and weekly charts; short-term charts cooling off.",
+      "since": "2026-12-02"
     },
     {
       "name": "Artemis Medicare Services Limited",
@@ -449,7 +392,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Bull",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
+      "note": "Strong on both monthly and weekly charts; short-term charts agree.",
+      "since": "2026-12-08"
     },
     {
       "name": "Aegis Logistics Ltd.",
@@ -461,7 +405,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-02"
     },
     {
       "name": "Global Health Ltd.",
@@ -473,7 +418,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-07"
     },
     {
       "name": "Jullundur Motor Agency (Delhi) Limited",
@@ -485,19 +431,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Bull",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
-    },
-    {
-      "name": "Metropolis Healthcare Limited",
-      "symbol": "METROPOLIS",
-      "close": 627.85,
-      "monthly": "Strong",
-      "weekly": "Strong",
-      "daily": "Bull",
-      "h4": "Weak",
-      "h1": "Bull",
-      "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts agree.",
+      "since": "2026-12-04"
     },
     {
       "name": "Bosch Ltd.",
@@ -509,31 +444,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
-    },
-    {
-      "name": "Nelcast Limited",
-      "symbol": "NELCAST",
-      "close": 174.35,
-      "monthly": "Strong",
-      "weekly": "Strong",
-      "daily": "Strong",
-      "h4": "Strong",
-      "h1": "Bull",
-      "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
-    },
-    {
-      "name": "Hindustan Aeronautics Ltd.",
-      "symbol": "HAL",
-      "close": 5526.0,
-      "monthly": "Strong",
-      "weekly": "Strong",
-      "daily": "Bull",
-      "h4": "Weak",
-      "h1": "Strong",
-      "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-11-30"
     },
     {
       "name": "Astra Microwave Products Limited",
@@ -545,19 +457,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Bull",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
-    },
-    {
-      "name": "Motilal Oswal Financial Services Ltd.",
-      "symbol": "MOTILALOFS",
-      "close": 1262.8,
-      "monthly": "Strong",
-      "weekly": "Strong",
-      "daily": "Strong",
-      "h4": "Strong",
-      "h1": "Bull",
-      "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
+      "note": "Strong on both monthly and weekly charts; short-term charts agree.",
+      "since": "2026-12-08"
     },
     {
       "name": "Parag Milk Foods Limited",
@@ -569,7 +470,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-01"
     },
     {
       "name": "Bank of India",
@@ -581,7 +483,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Bull",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
+      "note": "Strong on both monthly and weekly charts; short-term charts agree.",
+      "since": "2026-11-30"
     },
     {
       "name": "Coforge Ltd.",
@@ -593,7 +496,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "Star Health and Allied Insurance Company Ltd.",
@@ -605,7 +509,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Bull",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
+      "note": "Strong on both monthly and weekly charts; short-term charts agree.",
+      "since": "2026-12-04"
     },
     {
       "name": "Kolte - Patil Developers Limited",
@@ -617,43 +522,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
-    },
-    {
-      "name": "Pearl Global Industries Limited",
-      "symbol": "PGIL",
-      "close": 1540.3,
-      "monthly": "Bull",
-      "weekly": "Strong",
-      "daily": "Weak",
-      "h4": "Weak",
-      "h1": "Strong",
-      "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
-    },
-    {
-      "name": "Manaksia Coated Metals & Industries Limited",
-      "symbol": "MANAKCOAT",
-      "close": 170.45,
-      "monthly": "Bull",
-      "weekly": "Strong",
-      "daily": "Weak",
-      "h4": "Weak",
-      "h1": "Weak",
-      "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
-    },
-    {
-      "name": "Black Box Ltd.",
-      "symbol": "BBOX",
-      "close": 1134.15,
-      "monthly": "Strong",
-      "weekly": "Strong",
-      "daily": "Strong",
-      "h4": "Strong",
-      "h1": "Bull",
-      "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-07"
     },
     {
       "name": "Sasken Technologies Limited",
@@ -665,7 +535,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Bull",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
+      "note": "Strong on both monthly and weekly charts; short-term charts agree.",
+      "since": "2026-12-08"
     },
     {
       "name": "GP Petroleums Limited",
@@ -677,7 +548,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-08"
     },
     {
       "name": "LMW Limited",
@@ -689,7 +561,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Bull",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
+      "note": "Strong on both monthly and weekly charts; short-term charts agree.",
+      "since": "2026-12-03"
     },
     {
       "name": "360 ONE WAM Ltd.",
@@ -701,19 +574,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Strong",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts agree."
-    },
-    {
-      "name": "Wockhardt Ltd.",
-      "symbol": "WOCKPHARMA",
-      "close": 2439.0,
-      "monthly": "Strong",
-      "weekly": "Strong",
-      "daily": "Weak",
-      "h4": "Weak",
-      "h1": "Weak",
-      "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts agree.",
+      "since": "2026-12-04"
     },
     {
       "name": "Bharat Heavy Electricals Ltd.",
@@ -725,7 +587,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-01"
     },
     {
       "name": "Aeroflex Enterprises Limited",
@@ -737,7 +600,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Strong",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
+      "note": "Strong on both monthly and weekly charts; short-term charts agree.",
+      "since": "2026-12-04"
     },
     {
       "name": "Central Depository Services (India) Ltd.",
@@ -749,7 +613,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "Stel Holdings Limited",
@@ -761,7 +626,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "Granules India Ltd.",
@@ -773,7 +639,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bear",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts cooling off."
+      "note": "Strong on both monthly and weekly charts; short-term charts cooling off.",
+      "since": "2026-12-07"
     },
     {
       "name": "Privi Speciality Chemicals Ltd.",
@@ -785,7 +652,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Strong",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
+      "note": "Strong on both monthly and weekly charts; short-term charts agree.",
+      "since": "2026-12-08"
     },
     {
       "name": "Data Patterns (India) Ltd.",
@@ -797,7 +665,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Bull",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
+      "note": "Strong on both monthly and weekly charts; short-term charts agree.",
+      "since": "2026-12-08"
     },
     {
       "name": "Acutaas Chemicals Ltd.",
@@ -809,7 +678,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-03"
     },
     {
       "name": "K.P.R. Mill Ltd.",
@@ -821,7 +691,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Bull",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
+      "note": "Strong on both monthly and weekly charts; short-term charts agree.",
+      "since": "2026-12-04"
     },
     {
       "name": "SIGMA ADVANCED SYSTEMS LIMITED",
@@ -833,7 +704,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Strong",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-07"
     },
     {
       "name": "INOX India Ltd.",
@@ -845,7 +717,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "InterGlobe Aviation Ltd.",
@@ -857,19 +730,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Bull",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
-    },
-    {
-      "name": "Glaxosmithkline Pharmaceuticals Ltd.",
-      "symbol": "GLAXO",
-      "close": 2929.8,
-      "monthly": "Strong",
-      "weekly": "Bull",
-      "daily": "Weak",
-      "h4": "Weak",
-      "h1": "Bear",
-      "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "Sona BLW Precision Forgings Ltd.",
@@ -881,7 +743,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Strong",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts agree."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts agree.",
+      "since": "2026-12-04"
     },
     {
       "name": "Nitin Spinners Limited",
@@ -893,7 +756,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Strong",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-11-30"
     },
     {
       "name": "Max Estates Limited",
@@ -905,7 +769,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "FSN E-Commerce Ventures Ltd.",
@@ -917,7 +782,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Strong",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
+      "note": "Strong on both monthly and weekly charts; short-term charts agree.",
+      "since": "2026-12-08"
     },
     {
       "name": "Sansera Engineering Ltd.",
@@ -929,7 +795,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Bull",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
+      "note": "Strong on both monthly and weekly charts; short-term charts agree.",
+      "since": "2026-12-04"
     },
     {
       "name": "A B Infrabuild Limited",
@@ -941,7 +808,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Bull",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
+      "note": "Strong on both monthly and weekly charts; short-term charts agree.",
+      "since": "2026-12-07"
     },
     {
       "name": "Nahar Industrial Enterprises Limited",
@@ -953,19 +821,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bull",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
-    },
-    {
-      "name": "Navin Fluorine International Ltd.",
-      "symbol": "NAVINFLUOR",
-      "close": 11424.0,
-      "monthly": "Strong",
-      "weekly": "Strong",
-      "daily": "Bull",
-      "h4": "Bull",
-      "h1": "Bull",
-      "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "Neogen Chemicals Limited",
@@ -977,7 +834,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "Avadh Sugar & Energy Limited",
@@ -989,19 +847,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
-    },
-    {
-      "name": "Bank of Maharashtra",
-      "symbol": "MAHABANK",
-      "close": 104.06,
-      "monthly": "Strong",
-      "weekly": "Strong",
-      "daily": "Strong",
-      "h4": "Strong",
-      "h1": "Bull",
-      "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-07"
     },
     {
       "name": "Tilaknagar Industries Limited",
@@ -1013,7 +860,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "JSW Steel Ltd.",
@@ -1025,7 +873,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-07"
     },
     {
       "name": "AVT Natural Products Limited",
@@ -1037,7 +886,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-03"
     },
     {
       "name": "K.M.Sugar Mills Limited",
@@ -1049,19 +899,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
-    },
-    {
-      "name": "Krishna Defence And Allied Industries Limited",
-      "symbol": "KRISHNADEF",
-      "close": 1533.0,
-      "monthly": "Strong",
-      "weekly": "Bull",
-      "daily": "Bull",
-      "h4": "Weak",
-      "h1": "Bull",
-      "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "Sejal Glass Limited",
@@ -1073,7 +912,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Bear",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts cooling off."
+      "note": "Strong on both monthly and weekly charts; short-term charts cooling off.",
+      "since": "2026-12-07"
     },
     {
       "name": "Jubilant Pharmova Limited",
@@ -1085,7 +925,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-08"
     },
     {
       "name": "NINtec Systems Limited",
@@ -1097,19 +938,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
-    },
-    {
-      "name": "Aarti Pharmalabs Limited",
-      "symbol": "AARTIPHARM",
-      "close": 1112.0,
-      "monthly": "Strong",
-      "weekly": "Bull",
-      "daily": "Bull",
-      "h4": "Weak",
-      "h1": "Weak",
-      "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "Solar Industries India Ltd.",
@@ -1121,19 +951,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bull",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
-    },
-    {
-      "name": "Marico Ltd.",
-      "symbol": "MARICO",
-      "close": 933.9,
-      "monthly": "Strong",
-      "weekly": "Bull",
-      "daily": "Weak",
-      "h4": "Weak",
-      "h1": "Bear",
-      "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-03"
     },
     {
       "name": "Persistent Systems Ltd.",
@@ -1145,7 +964,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "Dr. Lal Path Labs Ltd.",
@@ -1157,19 +977,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Bull",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts agree."
-    },
-    {
-      "name": "Filatex India Limited",
-      "symbol": "FILATEX",
-      "close": 117.0,
-      "monthly": "Bull",
-      "weekly": "Strong",
-      "daily": "Weak",
-      "h4": "Strong",
-      "h1": "Bull",
-      "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts agree.",
+      "since": "2026-12-01"
     },
     {
       "name": "Engineers India Ltd.",
@@ -1181,7 +990,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Bull",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
+      "note": "Strong on both monthly and weekly charts; short-term charts agree.",
+      "since": "2026-12-08"
     },
     {
       "name": "Consolidated Finvest & Holdings Limited",
@@ -1193,7 +1003,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Strong",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts agree."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts agree.",
+      "since": "2026-12-04"
     },
     {
       "name": "Syrma SGS Technology Ltd.",
@@ -1205,7 +1016,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-08"
     },
     {
       "name": "Avalon Technologies Limited",
@@ -1217,19 +1029,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
-    },
-    {
-      "name": "Union Bank of India",
-      "symbol": "UNIONBANK",
-      "close": 213.55,
-      "monthly": "Bull",
-      "weekly": "Strong",
-      "daily": "Weak",
-      "h4": "Strong",
-      "h1": "Bull",
-      "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-09"
     },
     {
       "name": "NRB Bearing Limited",
@@ -1241,7 +1042,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Weak",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts mixed.",
+      "since": "2026-12-08"
     },
     {
       "name": "Kovai Medical Center & Hospital Limited",
@@ -1253,7 +1055,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Bull",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
+      "note": "Strong on both monthly and weekly charts; short-term charts agree.",
+      "since": "2026-12-04"
     },
     {
       "name": "UNO Minda Ltd.",
@@ -1265,7 +1068,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-03"
     },
     {
       "name": "Dhampur Bio Organics Limited",
@@ -1277,7 +1081,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "Swaraj Suiting Limited",
@@ -1289,7 +1094,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bear",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-12-04"
     },
     {
       "name": "Azad Engineering Ltd.",
@@ -1301,7 +1107,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Bull",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
+      "note": "Strong on both monthly and weekly charts; short-term charts agree.",
+      "since": "2026-12-09"
     },
     {
       "name": "Ratnaveer Precision Engineering Limited",
@@ -1313,19 +1120,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
-    },
-    {
-      "name": "Uttam Sugar Mills Limited",
-      "symbol": "UTTAMSUGAR",
-      "close": 407.7,
-      "monthly": "Strong",
-      "weekly": "Bull",
-      "daily": "Bull",
-      "h4": "Weak",
-      "h1": "Bear",
-      "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "SBC Exports Limited",
@@ -1337,7 +1133,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "Larsen & Toubro Ltd.",
@@ -1349,7 +1146,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Bull",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts agree."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts agree.",
+      "since": "2026-12-08"
     },
     {
       "name": "Petronet LNG Ltd.",
@@ -1361,19 +1159,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Bull",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts agree."
-    },
-    {
-      "name": "Divi's Laboratories Ltd.",
-      "symbol": "DIVISLAB",
-      "close": 12682.0,
-      "monthly": "Bull",
-      "weekly": "Bull",
-      "daily": "Weak",
-      "h4": "Weak",
-      "h1": "Bear",
-      "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts agree.",
+      "since": "2026-12-01"
     },
     {
       "name": "Anand Rathi Wealth Ltd.",
@@ -1385,7 +1172,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Strong",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts agree."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts agree.",
+      "since": "2026-12-04"
     },
     {
       "name": "Syncom Formulations (India) Limited",
@@ -1397,7 +1185,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bear",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-12-02"
     },
     {
       "name": "Centum Electronics Limited",
@@ -1409,7 +1198,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Bull",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
+      "note": "Strong on both monthly and weekly charts; short-term charts agree.",
+      "since": "2026-12-08"
     },
     {
       "name": "Vaxtex Cotfab Limited",
@@ -1421,7 +1211,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-07"
     },
     {
       "name": "Honasa Consumer Ltd.",
@@ -1433,7 +1224,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "Neuland Laboratories Ltd.",
@@ -1445,31 +1237,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bear",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
-    },
-    {
-      "name": "Indo Count Industries Limited",
-      "symbol": "ICIL",
-      "close": 685.35,
-      "monthly": "Bull",
-      "weekly": "Bull",
-      "daily": "Strong",
-      "h4": "Weak",
-      "h1": "Bull",
-      "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
-    },
-    {
-      "name": "Glenmark Pharmaceuticals Ltd.",
-      "symbol": "GLENMARK",
-      "close": 2977.6,
-      "monthly": "Strong",
-      "weekly": "Bull",
-      "daily": "Weak",
-      "h4": "Weak",
-      "h1": "Weak",
-      "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-12-03"
     },
     {
       "name": "Paras Defence and Space Technologies Limited",
@@ -1481,7 +1250,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Strong",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "Force Motors Ltd.",
@@ -1493,19 +1263,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
-    },
-    {
-      "name": "Apollo Hospitals Enterprise Ltd.",
-      "symbol": "APOLLOHOSP",
-      "close": 9328.0,
-      "monthly": "Strong",
-      "weekly": "Bull",
-      "daily": "Weak",
-      "h4": "Weak",
-      "h1": "Weak",
-      "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-11-30"
     },
     {
       "name": "Titan Company Ltd.",
@@ -1517,7 +1276,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Bull",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
+      "note": "Strong on both monthly and weekly charts; short-term charts agree.",
+      "since": "2026-12-09"
     },
     {
       "name": "Zydus Lifesciences Ltd.",
@@ -1529,7 +1289,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Bear",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts cooling off."
+      "note": "Strong on both monthly and weekly charts; short-term charts cooling off.",
+      "since": "2026-12-08"
     },
     {
       "name": "Craftsman Automation Ltd.",
@@ -1541,7 +1302,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bear",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-12-04"
     },
     {
       "name": "Narayana Hrudayalaya Ltd.",
@@ -1553,19 +1315,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
-    },
-    {
-      "name": "Tourism Finance Corporation of India Limited",
-      "symbol": "TFCILTD",
-      "close": 176.83,
-      "monthly": "Bull",
-      "weekly": "Strong",
-      "daily": "Strong",
-      "h4": "Strong",
-      "h1": "Strong",
-      "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts agree."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-07"
     },
     {
       "name": "Angel One Ltd.",
@@ -1577,7 +1328,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Bull",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts agree."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts agree.",
+      "since": "2026-12-04"
     },
     {
       "name": "BSE Ltd.",
@@ -1589,7 +1341,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Bull",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts agree."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts agree.",
+      "since": "2026-12-03"
     },
     {
       "name": "Vijaya Diagnostic Centre Ltd.",
@@ -1601,7 +1354,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bear",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-12-04"
     },
     {
       "name": "RBL Bank Ltd.",
@@ -1613,19 +1367,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Strong",
       "horizon": "Swing",
-      "note": "Strong on both monthly and weekly charts; short-term charts agree."
-    },
-    {
-      "name": "Chalet Hotels Limited",
-      "symbol": "CHALET",
-      "close": 883.5,
-      "monthly": "Strong",
-      "weekly": "Bull",
-      "daily": "Weak",
-      "h4": "Weak",
-      "h1": "Weak",
-      "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Strong on both monthly and weekly charts; short-term charts agree.",
+      "since": "2026-12-07"
     },
     {
       "name": "Tips Music Limited",
@@ -1637,7 +1380,8 @@ window.SITE = {
       "h4": "Bear",
       "h1": "Bear",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-12-01"
     },
     {
       "name": "ICICI Bank Ltd.",
@@ -1649,7 +1393,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Bull",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "Graphite India Ltd.",
@@ -1661,7 +1406,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bull",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-11-30"
     },
     {
       "name": "Mankind Pharma Ltd.",
@@ -1673,7 +1419,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "Adani Ports and Special Economic Zone Ltd.",
@@ -1685,7 +1432,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-02"
     },
     {
       "name": "Laurus Labs Ltd.",
@@ -1697,7 +1445,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bear",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-12-07"
     },
     {
       "name": "Cupid Ltd.",
@@ -1709,7 +1458,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-11-30"
     },
     {
       "name": "Cantabil Retail India Limited",
@@ -1721,19 +1471,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bear",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
-    },
-    {
-      "name": "Aurobindo Pharma Ltd.",
-      "symbol": "AUROPHARMA",
-      "close": 1896.8,
-      "monthly": "Bull",
-      "weekly": "Bull",
-      "daily": "Strong",
-      "h4": "Weak",
-      "h1": "Weak",
-      "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-12-04"
     },
     {
       "name": "Bank of Baroda",
@@ -1745,7 +1484,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Bull",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts agree."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts agree.",
+      "since": "2026-12-07"
     },
     {
       "name": "GHCL Textiles Limited",
@@ -1757,7 +1497,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "Great Eastern Shipping Co. Ltd.",
@@ -1769,7 +1510,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bear",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-11-30"
     },
     {
       "name": "SMS Pharmaceuticals Limited",
@@ -1781,7 +1523,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bear",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-12-01"
     },
     {
       "name": "PVR INOX Ltd.",
@@ -1793,7 +1536,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bear",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-12-04"
     },
     {
       "name": "Dhampur Sugar Mills Limited",
@@ -1805,7 +1549,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bear",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-12-04"
     },
     {
       "name": "Talbros Automotive Components Limited",
@@ -1817,19 +1562,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bear",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
-    },
-    {
-      "name": "Kotak Mahindra Bank Ltd.",
-      "symbol": "KOTAKBANK",
-      "close": 515.55,
-      "monthly": "Bull",
-      "weekly": "Bull",
-      "daily": "Weak",
-      "h4": "Bear",
-      "h1": "Bear",
-      "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-12-01"
     },
     {
       "name": "Arvind Limited",
@@ -1841,7 +1575,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bull",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-09"
     },
     {
       "name": "Poonawalla Fincorp Ltd.",
@@ -1853,7 +1588,8 @@ window.SITE = {
       "h4": "Bear",
       "h1": "Bear",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-12-04"
     },
     {
       "name": "Banco Products (I) Limited",
@@ -1865,7 +1601,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Bull",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-11-30"
     },
     {
       "name": "Sangam (India) Limited",
@@ -1877,7 +1614,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bear",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-12-04"
     },
     {
       "name": "Omax Autos Limited",
@@ -1889,7 +1627,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bear",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-12-04"
     },
     {
       "name": "Gland Pharma Ltd.",
@@ -1901,19 +1640,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
-    },
-    {
-      "name": "Multi Commodity Exchange of India Ltd.",
-      "symbol": "MCX",
-      "close": 4114.3,
-      "monthly": "Bull",
-      "weekly": "Bull",
-      "daily": "Bull",
-      "h4": "Weak",
-      "h1": "Bull",
-      "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "Bajaj Finance Ltd.",
@@ -1925,7 +1653,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bull",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-08"
     },
     {
       "name": "India Nippon Electricals Limited",
@@ -1937,7 +1666,8 @@ window.SITE = {
       "h4": "Bear",
       "h1": "Bear",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-12-04"
     },
     {
       "name": "Sun Pharmaceutical Industries Ltd.",
@@ -1949,7 +1679,8 @@ window.SITE = {
       "h4": "Bull",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-08"
     },
     {
       "name": "TSF INVESTMENTS LIMITED",
@@ -1961,7 +1692,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bear",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-12-04"
     },
     {
       "name": "Apollo Micro Systems Limited",
@@ -1973,7 +1705,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-08"
     },
     {
       "name": "Time Technoplast Limited",
@@ -1985,19 +1718,8 @@ window.SITE = {
       "h4": "Bear",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
-    },
-    {
-      "name": "Axis Bank Ltd.",
-      "symbol": "AXISBANK",
-      "close": 1423.2,
-      "monthly": "Strong",
-      "weekly": "Bull",
-      "daily": "Weak",
-      "h4": "Weak",
-      "h1": "Bear",
-      "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-12-07"
     },
     {
       "name": "Phoenix Mills Ltd.",
@@ -2009,7 +1731,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bull",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-04"
     },
     {
       "name": "Samvardhana Motherson International Ltd.",
@@ -2021,7 +1744,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Strong",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-08"
     },
     {
       "name": "Prestige Estates Projects Ltd.",
@@ -2033,7 +1757,8 @@ window.SITE = {
       "h4": "Bear",
       "h1": "Bear",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-12-04"
     },
     {
       "name": "Oberoi Realty Ltd.",
@@ -2045,7 +1770,8 @@ window.SITE = {
       "h4": "Bear",
       "h1": "Bear",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-12-04"
     },
     {
       "name": "United Spirits Ltd.",
@@ -2057,7 +1783,8 @@ window.SITE = {
       "h4": "Bear",
       "h1": "Bear",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-12-04"
     },
     {
       "name": "Shaily Engineering Plastics Limited",
@@ -2069,7 +1796,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bear",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-12-03"
     },
     {
       "name": "Krishana Phoschem Limited",
@@ -2081,7 +1809,8 @@ window.SITE = {
       "h4": "Strong",
       "h1": "Bull",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed.",
+      "since": "2026-12-08"
     },
     {
       "name": "Ethos Limited",
@@ -2093,7 +1822,8 @@ window.SITE = {
       "h4": "Bear",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-12-04"
     },
     {
       "name": "Sportking India Limited",
@@ -2105,19 +1835,8 @@ window.SITE = {
       "h4": "Bear",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
-    },
-    {
-      "name": "Dynamatic Technologies Limited",
-      "symbol": "DYNAMATECH",
-      "close": 14441.0,
-      "monthly": "Bull",
-      "weekly": "Bull",
-      "daily": "Weak",
-      "h4": "Weak",
-      "h1": "Weak",
-      "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts mixed."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-12-04"
     },
     {
       "name": "UltraTech Cement Ltd.",
@@ -2129,7 +1848,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bull",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-12-04"
     },
     {
       "name": "Minda Corporation Ltd.",
@@ -2141,7 +1861,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-12-09"
     },
     {
       "name": "India Tourism Development Corporation Limited",
@@ -2153,19 +1874,8 @@ window.SITE = {
       "h4": "Bear",
       "h1": "Weak",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
-    },
-    {
-      "name": "IDFC First Bank Ltd.",
-      "symbol": "IDFCFIRSTB",
-      "close": 83.91,
-      "monthly": "Bull",
-      "weekly": "Bull",
-      "daily": "Bear",
-      "h4": "Bear",
-      "h1": "Weak",
-      "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-12-04"
     },
     {
       "name": "Bharti Airtel Ltd.",
@@ -2177,7 +1887,8 @@ window.SITE = {
       "h4": "Weak",
       "h1": "Bull",
       "horizon": "Long term",
-      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off."
+      "note": "Monthly and weekly charts in an uptrend; short-term charts cooling off.",
+      "since": "2026-12-09"
     }
   ],
   "strong": [
@@ -2490,5 +2201,10 @@ window.SITE = {
       }
     ]
   },
-  "studies": []
+  "studies": [],
+  "focusWindow": {
+    "from": "2026-11-30",
+    "thisWeek": "2026-12-07",
+    "hidden": 36
+  }
 };
