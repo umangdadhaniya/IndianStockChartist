@@ -1,0 +1,46 @@
+2027-01-01 | Kite data 10:15:42 to 10:17:39 | Nifty first hour Green (+0.18%) | India VIX 13.37 (OK) | scanned 1982 stocks
+Setups: 120 | Nifty direction: 55 | Strong: 15 | Low volume: 70 | Wick 20-25% (studied): 38
+STRONG:
+  BHARATFORG | Buy | close 1837.0 | SL 1809.0 | risk 1.52% | 1st hr turnover Rs 21.64 Cr (OK) | VWAP Right
+  GENUSPOWER | Buy | close 225.08 | SL 218.0 | risk 3.15% | 1st hr turnover Rs 4.84 Cr (OK) | VWAP Right
+  JSWINFRA | Buy | close 329.6 | SL 327.0 | risk 0.79% | 1st hr turnover Rs 1.94 Cr (OK) | VWAP Right
+  EBGNG | Buy | close 455.35 | SL 448.0 | risk 1.61% | 1st hr turnover Rs 1.84 Cr (OK) | VWAP Right
+  TVSELECT | Buy | close 373.65 | SL 356.0 | risk 4.72% | 1st hr turnover Rs 1.44 Cr (OK) | VWAP Right
+  CSBBANK | Buy | close 272.35 | SL 267.9 | risk 1.63% | 1st hr turnover Rs 1.28 Cr (OK) | VWAP Right
+  LMW | Buy | close 18326.0 | SL 18085.0 | risk 1.32% | 1st hr turnover Rs 1.25 Cr (OK) | VWAP Right
+  MSTCLTD | Buy | close 590.4 | SL 583.9 | risk 1.1% | 1st hr turnover Rs 1.02 Cr (OK) | VWAP Right
+  UBL | Buy | close 1236.4 | SL 1225.9 | risk 0.85% | 1st hr turnover Rs 0.39 Cr (Low) | VWAP Right
+  TVSHLTD | Buy | close 11690.0 | SL 11580.0 | risk 0.94% | 1st hr turnover Rs 0.2 Cr (Low) | VWAP Right
+  ROSSARI | Buy | close 435.55 | SL 429.65 | risk 1.35% | 1st hr turnover Rs 0.16 Cr (Low) | VWAP Right
+  REMSONSIND | Buy | close 75.93 | SL 74.5 | risk 1.88% | 1st hr turnover Rs 0.1 Cr (Low) | VWAP Right
+  SUKHJITS | Buy | close 149.1 | SL 146.6 | risk 1.68% | 1st hr turnover Rs 0.08 Cr (Low) | VWAP Right
+  EMKAY | Buy | close 245.33 | SL 238.16 | risk 2.92% | 1st hr turnover Rs 0.05 Cr (Low) | VWAP Right
+  SEIL | Buy | close 158.74 | SL 155.02 | risk 2.34% | 1st hr turnover Rs 0.02 Cr (Low) | VWAP Right
+NIFTY DIRECTION, baaki setups (40, zyada volume upar):
+  GROWW | Buy | 4/4 checks | Wide 15-30% | Rs 61.57 Cr (OK) | SL 246.01
+  CDSL | Buy | 4/4 checks | Wide 15-30% | Rs 23.94 Cr (OK) | SL 1320.5
+  BLUESTONE | Buy | 4/4 checks | Wide 15-30% | Rs 15.67 Cr (OK) | SL 780.1
+  AMBER | Buy | 4/4 checks | Wide 15-30% | Rs 14.9 Cr (OK) | SL 6050.0
+  MAHACOAL | Buy | 4/4 checks | Wide 15-30% | Rs 7.5 Cr (OK) | SL 127.85
+  PFOCUS | Buy | 4/4 checks | Wide 15-30% | Rs 4.15 Cr (OK) | SL 238.0
+  ZAGGLE | Buy | 4/4 checks | Wide 15-30% | Rs 1.64 Cr (OK) | SL 152.0
+  FRACTAL | Buy | 4/4 checks | Wide 15-30% | Rs 1.63 Cr (OK) | SL 840.1
+  KIRIINDUS | Buy | 4/4 checks | Wide 15-30% | Rs 1.51 Cr (OK) | SL 466.25
+  JKTYRE | Buy | 4/4 checks | Wide 15-30% | Rs 1.31 Cr (OK) | SL 330.6
+  LTFOODS | Buy | 4/4 checks | Wide 15-30% | Rs 1.13 Cr (OK) | SL 407.65
+  SUMICHEM | Buy | 3/4 checks | Wide 15-30% | Rs 27.19 Cr (OK) | SL 334.95
+  KOLTEPATIL | Buy | 3/4 checks | Wide 15-30% | Rs 1.13 Cr (OK) | SL 382.1
+  INDIGOPNTS | Buy | 4/4 checks | Wide 15-30% | Rs 0.72 Cr (Low) | SL 1066.1
+  HEXT | Buy | 4/4 checks | Wide 15-30% | Rs 0.65 Cr (Low) | SL 452.6
+  PARKHOSPS | Buy | 4/4 checks | Wide 15-30% | Rs 0.65 Cr (Low) | SL 232.0
+  PICCADIL | Buy | 4/4 checks | Wide 15-30% | Rs 0.6 Cr (Low) | SL 433.9
+  CONCORDBIO | Buy | 4/4 checks | Wide 15-30% | Rs 0.58 Cr (Low) | SL 541.0
+  REGAAL | Buy | 4/4 checks | Wide 15-30% | Rs 0.55 Cr (Low) | SL 96.12
+  AVL | Buy | 4/4 checks | Wide 15-30% | Rs 0.25 Cr (Low) | SL 457.6
+  PAUSHAKLTD | Buy | 4/4 checks | Wide 15-30% | Rs 0.17 Cr (Low) | SL 561.1
+  EUROPRATIK | Buy | 4/4 checks | Wide 15-30% | Rs 0.16 Cr (Low) | SL 191.99
+  GEOJITFSL | Buy | 4/4 checks | Wide 15-30% | Rs 0.16 Cr (Low) | SL 71.34
+  SAIPARENT | Buy | 4/4 checks | Wide 15-30% | Rs 0.15 Cr (Low) | SL 444.65
+  OMAXE | Buy | 4/4 checks | Wide 15-30% | Rs 0.11 Cr (Low) | SL 78.64
+  ... aur 15 (Excel me)
+Nifty ke against: 65 setups (Excel me).
